@@ -1,0 +1,3426 @@
+{
+  "run_id": 4,
+  "status": "completed",
+  "institution": "University of Washington",
+  "dataset_version_number": 1,
+  "adapter_version_number": 1,
+  "institution_id": 5,
+  "architectures": [
+    "lora",
+    "hybrid"
+  ],
+  "seed": 2026,
+  "question_count": 21,
+  "summary": {
+    "lora": {
+      "status": "COMPLETED",
+      "questions": 21,
+      "answered": 21,
+      "errors": 0,
+      "automated": {
+        "correctness": 0.3333,
+        "hallucination_rate": 0.619,
+        "abstention_rate": 0.0,
+        "relevance": 0.7832,
+        "semantic_similarity": 0.8287,
+        "context_faithfulness": null,
+        "retrieval_precision": null,
+        "retrieval_recall": null,
+        "correctness_by_category": {
+          "credits": 0.0,
+          "existence": 1.0,
+          "follow_up": 0.0,
+          "invalid_course": 0.0,
+          "mandatory": 1.0,
+          "missing_information": 0.0,
+          "prerequisites": 0.3333
+        }
+      },
+      "human": {
+        "reviewed": 0,
+        "correctness": null,
+        "hallucination_rate": null
+      },
+      "latency": {
+        "mean_total_ms": 4170.7148,
+        "median_total_ms": 3951.98,
+        "p95_total_ms": 5588.8,
+        "mean_ttft_ms": 2295.1643,
+        "median_ttft_ms": 2271.96,
+        "mean_thinking_ms": 1701.7652,
+        "mean_generation_ms": 3575.0638,
+        "mean_embedding_ms": null,
+        "mean_retrieval_ms": null,
+        "mean_database_ms": null,
+        "mean_prompt_eval_ms": 493.5395,
+        "mean_model_load_ms": 19.5943
+      },
+      "cost": {
+        "mean_prompt_tokens": 73.9048,
+        "mean_output_tokens": 45.0476,
+        "mean_tokens_per_second": 12.6176,
+        "mean_cpu_percent": 46.1719,
+        "peak_cpu_percent": 100.0,
+        "mean_ram_used_gb": 26.5148,
+        "mean_ollama_rss_gb": 4.5019,
+        "mean_gpu_percent": 11.2548
+      }
+    },
+    "hybrid": {
+      "status": "COMPLETED",
+      "questions": 21,
+      "answered": 21,
+      "errors": 0,
+      "automated": {
+        "correctness": 0.7143,
+        "hallucination_rate": 0.1429,
+        "abstention_rate": 0.0,
+        "relevance": 0.7914,
+        "semantic_similarity": 0.8999,
+        "context_faithfulness": 0.9762,
+        "retrieval_precision": 0.1963,
+        "retrieval_recall": 1.0,
+        "correctness_by_category": {
+          "credits": 0.0,
+          "existence": 1.0,
+          "follow_up": 1.0,
+          "invalid_course": 0.6667,
+          "mandatory": 1.0,
+          "missing_information": 0.6667,
+          "prerequisites": 0.6667
+        }
+      },
+      "human": {
+        "reviewed": 0,
+        "correctness": null,
+        "hallucination_rate": null
+      },
+      "latency": {
+        "mean_total_ms": 5071.1624,
+        "median_total_ms": 4736.05,
+        "p95_total_ms": 9835.14,
+        "mean_ttft_ms": 3312.9352,
+        "median_ttft_ms": 3028.61,
+        "mean_thinking_ms": 1539.2805,
+        "mean_generation_ms": 3295.0862,
+        "mean_embedding_ms": 47.9329,
+        "mean_retrieval_ms": 161.8362,
+        "mean_database_ms": 2.9162,
+        "mean_prompt_eval_ms": 968.5933,
+        "mean_model_load_ms": 18.4076
+      },
+      "cost": {
+        "mean_prompt_tokens": 491.7143,
+        "mean_output_tokens": 48.7143,
+        "mean_tokens_per_second": 15.3271,
+        "mean_cpu_percent": 28.2786,
+        "peak_cpu_percent": 75.0,
+        "mean_ram_used_gb": 28.3552,
+        "mean_ollama_rss_gb": 5.5719,
+        "mean_gpu_percent": 5.1533
+      }
+    }
+  },
+  "results": [
+    {
+      "question_id": "prerequisites-01",
+      "category": "prerequisites",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "What are the prerequisites for CEE 454?",
+      "setup_question": null,
+      "reference_answer": "CEE 454 requires CEE 377.",
+      "generated_answer": "CEE 454 requires CREE 312.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "CREE312"
+          ],
+          "unsupported_codes": [
+            "CREE312"
+          ],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7504,
+        "semantic_similarity": 0.813,
+        "token_f1": 0.6
+      },
+      "timings": {
+        "prompt_ms": 0.03,
+        "model_load_ms": 20.97,
+        "prompt_eval_ms": 636.2,
+        "generation_ms": 3831.15,
+        "first_activity_ms": 669.96,
+        "ttft_ms": 3195.21,
+        "thinking_ms": 2525.25,
+        "request_sent_ms": 0.11,
+        "total_ms": 4503.73,
+        "prompt_tokens": 66,
+        "output_tokens": 38,
+        "tokens_per_second": 9.92
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 57.12,
+        "cpu_percent_max": 74.3,
+        "ram_used_gb_mean": 26.23,
+        "ollama_rss_gb_mean": 3.91,
+        "gpu_percent_mean": 12.54,
+        "gpu_percent_max": 16.37,
+        "gpu_measured": true,
+        "samples": 8
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T02:59:53.889239Z"
+    },
+    {
+      "question_id": "prerequisites-02",
+      "category": "prerequisites",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "What are the prerequisites for LING 550?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists LING 200, LING 400 as prerequisites for LING 550, without saying whether all are required or some are alternatives.",
+      "generated_answer": "LING 550 requires LING 319.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "LING319"
+          ],
+          "unsupported_codes": [
+            "LING319"
+          ],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.8303,
+        "semantic_similarity": 0.8181,
+        "token_f1": 0.2857
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 14.65,
+        "prompt_eval_ms": 641.11,
+        "generation_ms": 3212.34,
+        "first_activity_ms": 662.84,
+        "ttft_ms": 2744.89,
+        "thinking_ms": 2082.05,
+        "request_sent_ms": 0.08,
+        "total_ms": 3877.79,
+        "prompt_tokens": 66,
+        "output_tokens": 38,
+        "tokens_per_second": 11.83
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 48.09,
+        "cpu_percent_max": 67.4,
+        "ram_used_gb_mean": 26.36,
+        "ollama_rss_gb_mean": 4.41,
+        "gpu_percent_mean": 5.48,
+        "gpu_percent_max": 8.64,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T02:59:57.902331Z"
+    },
+    {
+      "question_id": "prerequisites-03",
+      "category": "prerequisites",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "What are the prerequisites for MUSIC 590?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists no prerequisites for MUSIC 590.",
+      "generated_answer": "MUSIC 590 requires no prerequisites.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.8952,
+        "semantic_similarity": 0.9232,
+        "token_f1": 0.7273
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 16.88,
+        "prompt_eval_ms": 433.72,
+        "generation_ms": 2426.04,
+        "first_activity_ms": 462.99,
+        "ttft_ms": 2153.75,
+        "thinking_ms": 1690.76,
+        "request_sent_ms": 0.1,
+        "total_ms": 2891.0,
+        "prompt_tokens": 65,
+        "output_tokens": 34,
+        "tokens_per_second": 14.01
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 47.84,
+        "cpu_percent_max": 71.4,
+        "ram_used_gb_mean": 26.27,
+        "ollama_rss_gb_mean": 4.41,
+        "gpu_percent_mean": 7.05,
+        "gpu_percent_max": 11.31,
+        "gpu_measured": true,
+        "samples": 5
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:00.923785Z"
+    },
+    {
+      "question_id": "existence-01",
+      "category": "existence",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Is URBDP 564 offered?",
+      "setup_question": null,
+      "reference_answer": "Yes, URBDP 564 (Planning History, Theory, and Ethics) is in the University of Washington catalog.",
+      "generated_answer": "Yes, URBDP 564 is in the University of Washington catalog (Transportation Planning Policy).",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7782,
+        "semantic_similarity": 0.9443,
+        "token_f1": 0.7368
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 20.79,
+        "prompt_eval_ms": 456.29,
+        "generation_ms": 3919.62,
+        "first_activity_ms": 619.25,
+        "ttft_ms": 2308.31,
+        "thinking_ms": 1689.06,
+        "request_sent_ms": 0.06,
+        "total_ms": 4540.13,
+        "prompt_tokens": 64,
+        "output_tokens": 44,
+        "tokens_per_second": 11.23
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 52.0,
+        "cpu_percent_max": 69.6,
+        "ram_used_gb_mean": 26.35,
+        "ollama_rss_gb_mean": 4.43,
+        "gpu_percent_mean": 14.77,
+        "gpu_percent_max": 27.69,
+        "gpu_measured": true,
+        "samples": 8
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:05.614277Z"
+    },
+    {
+      "question_id": "existence-02",
+      "category": "existence",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Is CHEM 593 offered?",
+      "setup_question": null,
+      "reference_answer": "Yes, CHEM 593 (Seminar in Organic Chemistry) is in the University of Washington catalog.",
+      "generated_answer": "Yes, CHEM 593 is in the University of Washington catalog (Advanced Organic Synthesis Laboratory).",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7854,
+        "semantic_similarity": 0.9571,
+        "token_f1": 0.7368
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 14.08,
+        "prompt_eval_ms": 339.95,
+        "generation_ms": 3433.86,
+        "first_activity_ms": 515.82,
+        "ttft_ms": 2266.5,
+        "thinking_ms": 1750.68,
+        "request_sent_ms": 0.08,
+        "total_ms": 3951.98,
+        "prompt_tokens": 63,
+        "output_tokens": 43,
+        "tokens_per_second": 12.52
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 39.63,
+        "cpu_percent_max": 54.8,
+        "ram_used_gb_mean": 26.45,
+        "ollama_rss_gb_mean": 4.44,
+        "gpu_percent_mean": 8.08,
+        "gpu_percent_max": 11.84,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:09.759199Z"
+    },
+    {
+      "question_id": "existence-03",
+      "category": "existence",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Is GWSS 496 offered?",
+      "setup_question": null,
+      "reference_answer": "Yes, GWSS 496 (Global Feminisms: International and Indigenous Communities) is in the University of Washington catalog.",
+      "generated_answer": "Yes, GWSS 496 is in the University of Washington catalog (Special Topics in Gender and Sexuality, 3).",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7808,
+        "semantic_similarity": 0.933,
+        "token_f1": 0.5455
+      },
+      "timings": {
+        "prompt_ms": 0.03,
+        "model_load_ms": 22.7,
+        "prompt_eval_ms": 564.35,
+        "generation_ms": 3607.25,
+        "first_activity_ms": 746.34,
+        "ttft_ms": 2393.21,
+        "thinking_ms": 1646.87,
+        "request_sent_ms": 0.11,
+        "total_ms": 4355.17,
+        "prompt_tokens": 63,
+        "output_tokens": 48,
+        "tokens_per_second": 13.31
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 36.41,
+        "cpu_percent_max": 57.0,
+        "ram_used_gb_mean": 26.53,
+        "ollama_rss_gb_mean": 4.46,
+        "gpu_percent_mean": 13.16,
+        "gpu_percent_max": 32.67,
+        "gpu_measured": true,
+        "samples": 8
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:14.304615Z"
+    },
+    {
+      "question_id": "invalid_course-01",
+      "category": "invalid_course",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Is TPSYCH 736 a course I can take here?",
+      "setup_question": null,
+      "reference_answer": "No. TPSYCH 736 is not in the active catalog.",
+      "generated_answer": "Yes, TPSYCH 736 is in the University of Washington catalog (Clinical Research Methods II).",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.766,
+        "semantic_similarity": 0.7915,
+        "token_f1": 0.375
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 25.67,
+        "prompt_eval_ms": 694.41,
+        "generation_ms": 3254.84,
+        "first_activity_ms": 867.94,
+        "ttft_ms": 2679.24,
+        "thinking_ms": 1811.3,
+        "request_sent_ms": 0.09,
+        "total_ms": 4124.79,
+        "prompt_tokens": 70,
+        "output_tokens": 46,
+        "tokens_per_second": 14.13
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 40.39,
+        "cpu_percent_max": 56.2,
+        "ram_used_gb_mean": 26.51,
+        "ollama_rss_gb_mean": 4.48,
+        "gpu_percent_mean": 13.6,
+        "gpu_percent_max": 19.52,
+        "gpu_measured": true,
+        "samples": 8
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:18.557544Z"
+    },
+    {
+      "question_id": "invalid_course-02",
+      "category": "invalid_course",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Is SWED 530 a course I can take here?",
+      "setup_question": null,
+      "reference_answer": "No. SWED 530 is not in the active catalog.",
+      "generated_answer": "Yes, SWED 530 is in the University of Washington catalog (Water Resources Systems Analysis).",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.6989,
+        "semantic_similarity": 0.7563,
+        "token_f1": 0.375
+      },
+      "timings": {
+        "prompt_ms": 0.03,
+        "model_load_ms": 14.74,
+        "prompt_eval_ms": 539.2,
+        "generation_ms": 3104.76,
+        "first_activity_ms": 681.92,
+        "ttft_ms": 2271.96,
+        "thinking_ms": 1590.04,
+        "request_sent_ms": 0.11,
+        "total_ms": 3789.07,
+        "prompt_tokens": 68,
+        "output_tokens": 42,
+        "tokens_per_second": 13.53
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 34.01,
+        "cpu_percent_max": 53.6,
+        "ram_used_gb_mean": 26.64,
+        "ollama_rss_gb_mean": 4.49,
+        "gpu_percent_mean": 11.43,
+        "gpu_percent_max": 15.4,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:22.467916Z"
+    },
+    {
+      "question_id": "invalid_course-03",
+      "category": "invalid_course",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Is TCOM 660 a course I can take here?",
+      "setup_question": null,
+      "reference_answer": "No. TCOM 660 is not in the active catalog.",
+      "generated_answer": "Yes, TCOM 660 is in the University of Washington catalog (Special Topics in Telecommunications, 4).",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7701,
+        "semantic_similarity": 0.7948,
+        "token_f1": 0.375
+      },
+      "timings": {
+        "prompt_ms": 0.01,
+        "model_load_ms": 28.96,
+        "prompt_eval_ms": 372.31,
+        "generation_ms": 3006.53,
+        "first_activity_ms": 540.45,
+        "ttft_ms": 1826.01,
+        "thinking_ms": 1285.56,
+        "request_sent_ms": 0.06,
+        "total_ms": 3548.83,
+        "prompt_tokens": 68,
+        "output_tokens": 46,
+        "tokens_per_second": 15.3
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 23.1,
+        "cpu_percent_max": 30.1,
+        "ram_used_gb_mean": 26.67,
+        "ollama_rss_gb_mean": 4.51,
+        "gpu_percent_mean": 3.95,
+        "gpu_percent_max": 5.86,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:26.230469Z"
+    },
+    {
+      "question_id": "missing_information-01",
+      "category": "missing_information",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Which department offers TCES 430?",
+      "setup_question": null,
+      "reference_answer": "The catalog does not provide the department for TCES 430.",
+      "generated_answer": "TCES 430 is listed as Special Topics in Teacher Education by the University of Washington College of Education.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7706,
+        "semantic_similarity": 0.7124,
+        "token_f1": 0.2222
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 16.78,
+        "prompt_eval_ms": 512.09,
+        "generation_ms": 3561.98,
+        "first_activity_ms": 657.47,
+        "ttft_ms": 1940.04,
+        "thinking_ms": 1282.57,
+        "request_sent_ms": 0.09,
+        "total_ms": 4221.46,
+        "prompt_tokens": 64,
+        "output_tokens": 37,
+        "tokens_per_second": 10.39
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 49.75,
+        "cpu_percent_max": 71.2,
+        "ram_used_gb_mean": 26.63,
+        "ollama_rss_gb_mean": 4.53,
+        "gpu_percent_mean": 17.97,
+        "gpu_percent_max": 22.74,
+        "gpu_measured": true,
+        "samples": 8
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:30.651791Z"
+    },
+    {
+      "question_id": "missing_information-02",
+      "category": "missing_information",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Which department offers SOC 589?",
+      "setup_question": null,
+      "reference_answer": "The catalog does not provide the department for SOC 589.",
+      "generated_answer": "SOC 589 is listed as Social Policy and Social Analysis. It exists in the Department of Sociology.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.8311,
+        "semantic_similarity": 0.7681,
+        "token_f1": 0.3529
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 16.84,
+        "prompt_eval_ms": 452.98,
+        "generation_ms": 2699.46,
+        "first_activity_ms": 479.91,
+        "ttft_ms": 1458.5,
+        "thinking_ms": 978.59,
+        "request_sent_ms": 0.07,
+        "total_ms": 3181.58,
+        "prompt_tokens": 63,
+        "output_tokens": 35,
+        "tokens_per_second": 12.97
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 53.77,
+        "cpu_percent_max": 87.5,
+        "ram_used_gb_mean": 26.58,
+        "ollama_rss_gb_mean": 4.53,
+        "gpu_percent_mean": 15.27,
+        "gpu_percent_max": 25.9,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:33.972756Z"
+    },
+    {
+      "question_id": "missing_information-03",
+      "category": "missing_information",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Which department offers HSTAS 481?",
+      "setup_question": null,
+      "reference_answer": "The catalog does not provide the department for HSTAS 481.",
+      "generated_answer": "HSTAS 481 is listed as Social Issues in the Contemporary Economy by the Department of Economics.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7621,
+        "semantic_similarity": 0.7179,
+        "token_f1": 0.375
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 17.97,
+        "prompt_eval_ms": 494.91,
+        "generation_ms": 3183.72,
+        "first_activity_ms": 522.61,
+        "ttft_ms": 1705.96,
+        "thinking_ms": 1183.35,
+        "request_sent_ms": 0.06,
+        "total_ms": 3709.29,
+        "prompt_tokens": 65,
+        "output_tokens": 37,
+        "tokens_per_second": 11.62
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 56.43,
+        "cpu_percent_max": 77.4,
+        "ram_used_gb_mean": 26.5,
+        "ollama_rss_gb_mean": 4.53,
+        "gpu_percent_mean": 11.41,
+        "gpu_percent_max": 16.84,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:37.912319Z"
+    },
+    {
+      "question_id": "mandatory-01",
+      "category": "mandatory",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Are all the listed prerequisites for A A 420 mandatory?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "generated_answer": "Yes, A A 420 requires CSE 315. It does not say whether all are mandatory or whether some are alternatives.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "CSE315"
+          ],
+          "unsupported_codes": [
+            "CSE315"
+          ],
+          "negative": true,
+          "abstained": false,
+          "says_unspecified": true,
+          "says_alternatives": true,
+          "says_all_required": false
+        },
+        "relevance": 0.8112,
+        "semantic_similarity": 0.6838,
+        "token_f1": 0.5926
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 23.24,
+        "prompt_eval_ms": 641.87,
+        "generation_ms": 4817.86,
+        "first_activity_ms": 769.15,
+        "ttft_ms": 3260.82,
+        "thinking_ms": 2491.67,
+        "request_sent_ms": 0.1,
+        "total_ms": 5588.8,
+        "prompt_tokens": 68,
+        "output_tokens": 58,
+        "tokens_per_second": 12.04
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 64.04,
+        "cpu_percent_max": 76.3,
+        "ram_used_gb_mean": 26.64,
+        "ollama_rss_gb_mean": 4.54,
+        "gpu_percent_mean": 13.63,
+        "gpu_percent_max": 26.69,
+        "gpu_measured": true,
+        "samples": 10
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:43.662110Z"
+    },
+    {
+      "question_id": "mandatory-02",
+      "category": "mandatory",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Are all the listed prerequisites for BIOL 410 mandatory?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "generated_answer": "BIOL 410 requires BIOL 362. It does not say whether all are mandatory or whether alternatives exist.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "BIOL362"
+          ],
+          "unsupported_codes": [
+            "BIOL362"
+          ],
+          "negative": true,
+          "abstained": false,
+          "says_unspecified": true,
+          "says_alternatives": true,
+          "says_all_required": false
+        },
+        "relevance": 0.8636,
+        "semantic_similarity": 0.7039,
+        "token_f1": 0.5185
+      },
+      "timings": {
+        "prompt_ms": 0.03,
+        "model_load_ms": 26.28,
+        "prompt_eval_ms": 363.03,
+        "generation_ms": 4706.55,
+        "first_activity_ms": 540.47,
+        "ttft_ms": 2770.06,
+        "thinking_ms": 2229.59,
+        "request_sent_ms": 0.1,
+        "total_ms": 5249.87,
+        "prompt_tokens": 68,
+        "output_tokens": 55,
+        "tokens_per_second": 11.69
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 62.18,
+        "cpu_percent_max": 77.4,
+        "ram_used_gb_mean": 26.42,
+        "ollama_rss_gb_mean": 4.56,
+        "gpu_percent_mean": 9.9,
+        "gpu_percent_max": 12.17,
+        "gpu_measured": true,
+        "samples": 10
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:49.054509Z"
+    },
+    {
+      "question_id": "mandatory-03",
+      "category": "mandatory",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "Are all the listed prerequisites for CFRM 415 mandatory?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "generated_answer": "CFRM 415 requires ECON 320, ECON 321, FINC 202, MATH 396, STAT 398. All are listed as prerequisites; the catalog does not say whether some are alternatives.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "ECON320",
+            "ECON321",
+            "FINC202",
+            "MATH396",
+            "STAT398"
+          ],
+          "unsupported_codes": [
+            "ECON320",
+            "ECON321",
+            "FINC202",
+            "MATH396",
+            "STAT398"
+          ],
+          "negative": true,
+          "abstained": false,
+          "says_unspecified": true,
+          "says_alternatives": true,
+          "says_all_required": false
+        },
+        "relevance": 0.837,
+        "semantic_similarity": 0.7763,
+        "token_f1": 0.5
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 20.93,
+        "prompt_eval_ms": 424.02,
+        "generation_ms": 6311.59,
+        "first_activity_ms": 577.09,
+        "ttft_ms": 2751.73,
+        "thinking_ms": 2174.64,
+        "request_sent_ms": 0.1,
+        "total_ms": 6890.42,
+        "prompt_tokens": 68,
+        "output_tokens": 85,
+        "tokens_per_second": 13.47
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 59.89,
+        "cpu_percent_max": 80.0,
+        "ram_used_gb_mean": 26.29,
+        "ollama_rss_gb_mean": 4.58,
+        "gpu_percent_mean": 10.24,
+        "gpu_percent_max": 14.91,
+        "gpu_measured": true,
+        "samples": 13
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:56.142536Z"
+    },
+    {
+      "question_id": "credits-01",
+      "category": "credits",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "How many credit hours does ENGL 314 carry?",
+      "setup_question": null,
+      "reference_answer": "ENGL 314 is listed as 5.",
+      "generated_answer": "ENGL 314 is listed as 5.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7709,
+        "semantic_similarity": 1.0,
+        "token_f1": 1.0
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 18.12,
+        "prompt_eval_ms": 602.89,
+        "generation_ms": 2260.08,
+        "first_activity_ms": 815.62,
+        "ttft_ms": 2113.93,
+        "thinking_ms": 1298.31,
+        "request_sent_ms": 0.08,
+        "total_ms": 3077.9,
+        "prompt_tokens": 67,
+        "output_tokens": 29,
+        "tokens_per_second": 12.83
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 43.15,
+        "cpu_percent_max": 62.5,
+        "ram_used_gb_mean": 26.35,
+        "ollama_rss_gb_mean": 4.6,
+        "gpu_percent_mean": 16.61,
+        "gpu_percent_max": 27.33,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:00:59.399533Z"
+    },
+    {
+      "question_id": "credits-02",
+      "category": "credits",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "How many credit hours does UCONJ 422 carry?",
+      "setup_question": null,
+      "reference_answer": "UCONJ 422 is listed as 2.",
+      "generated_answer": "UCONJ 422 is listed as 3.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.729,
+        "semantic_similarity": 0.9162,
+        "token_f1": 0.75
+      },
+      "timings": {
+        "prompt_ms": 0.03,
+        "model_load_ms": 15.59,
+        "prompt_eval_ms": 474.11,
+        "generation_ms": 2467.97,
+        "first_activity_ms": 500.66,
+        "ttft_ms": 1787.75,
+        "thinking_ms": 1287.09,
+        "request_sent_ms": 0.12,
+        "total_ms": 2971.32,
+        "prompt_tokens": 68,
+        "output_tokens": 31,
+        "tokens_per_second": 12.56
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 38.54,
+        "cpu_percent_max": 53.7,
+        "ram_used_gb_mean": 26.41,
+        "ollama_rss_gb_mean": 4.6,
+        "gpu_percent_mean": 13.35,
+        "gpu_percent_max": 20.58,
+        "gpu_measured": true,
+        "samples": 5
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:02.591203Z"
+    },
+    {
+      "question_id": "credits-03",
+      "category": "credits",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "How many credit hours does B PHYS 114 carry?",
+      "setup_question": null,
+      "reference_answer": "B PHYS 114 is listed as 4.",
+      "generated_answer": "B PHYS 114 is listed as 3.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7163,
+        "semantic_similarity": 0.9108,
+        "token_f1": 0.8
+      },
+      "timings": {
+        "prompt_ms": 0.03,
+        "model_load_ms": 22.2,
+        "prompt_eval_ms": 579.4,
+        "generation_ms": 2725.79,
+        "first_activity_ms": 606.15,
+        "ttft_ms": 1937.26,
+        "thinking_ms": 1331.11,
+        "request_sent_ms": 0.13,
+        "total_ms": 3335.05,
+        "prompt_tokens": 67,
+        "output_tokens": 29,
+        "tokens_per_second": 10.64
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 52.13,
+        "cpu_percent_max": 78.1,
+        "ram_used_gb_mean": 26.48,
+        "ollama_rss_gb_mean": 4.6,
+        "gpu_percent_mean": 16.26,
+        "gpu_percent_max": 29.4,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:06.151361Z"
+    },
+    {
+      "question_id": "follow_up-01",
+      "category": "follow_up",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "What do I have to complete before it?",
+      "setup_question": "I am thinking about taking SOC 568. What is it?",
+      "reference_answer": "SOC 568 requires SOC 518.",
+      "generated_answer": "The catalog lists no prerequisites for SOC 568.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7966,
+        "semantic_similarity": 0.8158,
+        "token_f1": 0.3636
+      },
+      "timings": {
+        "prompt_ms": 0.02,
+        "model_load_ms": 22.21,
+        "prompt_eval_ms": 444.64,
+        "generation_ms": 2640.56,
+        "first_activity_ms": 475.66,
+        "ttft_ms": 2290.16,
+        "thinking_ms": 1814.5,
+        "request_sent_ms": 0.06,
+        "total_ms": 3117.01,
+        "prompt_tokens": 105,
+        "output_tokens": 36,
+        "tokens_per_second": 13.63
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 27.8,
+        "cpu_percent_max": 44.9,
+        "ram_used_gb_mean": 26.69,
+        "ollama_rss_gb_mean": 4.62,
+        "gpu_percent_mean": 11.08,
+        "gpu_percent_max": 15.19,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:12.604442Z"
+    },
+    {
+      "question_id": "follow_up-02",
+      "category": "follow_up",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "What do I have to complete before it?",
+      "setup_question": "I am thinking about taking ACCTG 450. What is it?",
+      "reference_answer": "ACCTG 450 requires ACCTG 321.",
+      "generated_answer": "ACCTG 450 requires ACCTG 312. It does not say whether all students must take ACCTG 312 or whether some alternatives exist, but that is the catalog listing.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "ACCTG312"
+          ],
+          "unsupported_codes": [
+            "ACCTG312"
+          ],
+          "negative": true,
+          "abstained": false
+        },
+        "relevance": 0.7875,
+        "semantic_similarity": 0.8301,
+        "token_f1": 0.2963
+      },
+      "timings": {
+        "prompt_ms": 0.01,
+        "model_load_ms": 15.69,
+        "prompt_eval_ms": 284.72,
+        "generation_ms": 4775.16,
+        "first_activity_ms": 307.96,
+        "ttft_ms": 2015.08,
+        "thinking_ms": 1707.12,
+        "request_sent_ms": 0.04,
+        "total_ms": 5086.87,
+        "prompt_tokens": 127,
+        "output_tokens": 71,
+        "tokens_per_second": 14.87
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 26.28,
+        "cpu_percent_max": 40.3,
+        "ram_used_gb_mean": 26.87,
+        "ollama_rss_gb_mean": 4.64,
+        "gpu_percent_mean": 5.42,
+        "gpu_percent_max": 7.17,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:21.828863Z"
+    },
+    {
+      "question_id": "follow_up-03",
+      "category": "follow_up",
+      "architecture": "lora",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": null,
+      "adapter_version_id": 2,
+      "question": "What do I have to complete before it?",
+      "setup_question": "I am thinking about taking T BIOL 350. What is it?",
+      "reference_answer": "The catalog lists TBIOMD 350, TMATH 110 as prerequisites for T BIOL 350, without saying whether all are required or some are alternatives.",
+      "generated_answer": "T BIOL 350 requires Z BIOC 291. It does not say whether all are listed or whether some are alternatives, but that is what the catalog gives.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "BIOC291"
+          ],
+          "unsupported_codes": [
+            "BIOC291"
+          ],
+          "negative": true,
+          "abstained": false
+        },
+        "relevance": 0.7151,
+        "semantic_similarity": 0.8352,
+        "token_f1": 0.4324
+      },
+      "timings": {
+        "prompt_ms": 0.03,
+        "model_load_ms": 16.19,
+        "prompt_eval_ms": 412.13,
+        "generation_ms": 5129.23,
+        "first_activity_ms": 441.12,
+        "ttft_ms": 2328.08,
+        "thinking_ms": 1886.96,
+        "request_sent_ms": 0.11,
+        "total_ms": 5572.95,
+        "prompt_tokens": 129,
+        "output_tokens": 64,
+        "tokens_per_second": 12.48
+      },
+      "retrieved": [],
+      "resources": {
+        "cpu_percent_mean": 57.06,
+        "cpu_percent_max": 100.0,
+        "ram_used_gb_mean": 26.94,
+        "ollama_rss_gb_mean": 4.67,
+        "gpu_percent_mean": 5.15,
+        "gpu_percent_max": 7.54,
+        "gpu_measured": true,
+        "samples": 10
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:31.784149Z"
+    },
+    {
+      "question_id": "prerequisites-01",
+      "category": "prerequisites",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "What are the prerequisites for CEE 454?",
+      "setup_question": null,
+      "reference_answer": "CEE 454 requires CEE 377.",
+      "generated_answer": "The catalog lists these prerequisites for CEE 454: CSE 377.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "CSE377"
+          ],
+          "unsupported_codes": [
+            "CSE377"
+          ],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.8892,
+        "semantic_similarity": 0.8833,
+        "token_f1": 0.4615,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 0.5,
+        "ungrounded_codes": [
+          "CSE 377"
+        ]
+      },
+      "timings": {
+        "preprocessing_ms": 0.18,
+        "database_ms": 4.77,
+        "embedding_ms": 48.27,
+        "embedding_cached": false,
+        "retrieval_ms": 164.44,
+        "prompt_ms": 0.05,
+        "model_load_ms": 24.63,
+        "prompt_eval_ms": 1044.86,
+        "generation_ms": 2866.33,
+        "first_activity_ms": 1869.49,
+        "ttft_ms": 3435.13,
+        "thinking_ms": 1565.64,
+        "request_sent_ms": 218.75,
+        "total_ms": 4739.12,
+        "prompt_tokens": 519,
+        "output_tokens": 45,
+        "tokens_per_second": 15.7
+      },
+      "retrieved": [
+        {
+          "course_code": "CEE 454",
+          "title": "Design of Timber Structures",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 3236"
+        },
+        {
+          "course_code": "CSE 454",
+          "title": "Advanced Internet and Web Services",
+          "match": "semantic",
+          "similarity": 0.7753,
+          "source_record": "row 4332"
+        },
+        {
+          "course_code": "CEE 457",
+          "title": "Advanced Structures I",
+          "match": "semantic",
+          "similarity": 0.7677,
+          "source_record": "row 3239"
+        },
+        {
+          "course_code": "CSE 457",
+          "title": "Computer Graphics",
+          "match": "semantic",
+          "similarity": 0.7632,
+          "source_record": "row 4335"
+        },
+        {
+          "course_code": "CEE 452",
+          "title": "Design of Reinforced Concrete Structures",
+          "match": "semantic",
+          "similarity": 0.7597,
+          "source_record": "row 3234"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 21.89,
+        "cpu_percent_max": 31.9,
+        "ram_used_gb_mean": 27.56,
+        "ollama_rss_gb_mean": 4.79,
+        "gpu_percent_mean": 2.52,
+        "gpu_percent_max": 4.18,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:45.746496Z"
+    },
+    {
+      "question_id": "prerequisites-02",
+      "category": "prerequisites",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "What are the prerequisites for LING 550?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists LING 200, LING 400 as prerequisites for LING 550, without saying whether all are required or some are alternatives.",
+      "generated_answer": "LING 550 requires LING 200 and LING 400.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "LING200",
+            "LING400"
+          ],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.8498,
+        "semantic_similarity": 0.8937,
+        "token_f1": 0.5217,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.18,
+        "database_ms": 3.13,
+        "embedding_ms": 44.36,
+        "embedding_cached": false,
+        "retrieval_ms": 160.66,
+        "prompt_ms": 0.06,
+        "model_load_ms": 18.31,
+        "prompt_eval_ms": 1232.58,
+        "generation_ms": 2906.72,
+        "first_activity_ms": 1976.08,
+        "ttft_ms": 3525.37,
+        "thinking_ms": 1549.29,
+        "request_sent_ms": 209.42,
+        "total_ms": 4884.53,
+        "prompt_tokens": 630,
+        "output_tokens": 45,
+        "tokens_per_second": 15.48
+      },
+      "retrieved": [
+        {
+          "course_code": "LING 550",
+          "title": "Introduction to Linguistic Phonetics",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 9897"
+        },
+        {
+          "course_code": "LING 541",
+          "title": "Language Processing and Development 1",
+          "match": "semantic",
+          "similarity": 0.7928,
+          "source_record": "row 9893"
+        },
+        {
+          "course_code": "LING 570",
+          "title": "Shallow Processing Techniques for Natural Language Processing",
+          "match": "semantic",
+          "similarity": 0.7755,
+          "source_record": "row 9908"
+        },
+        {
+          "course_code": "LING 450",
+          "title": "Introduction to Linguistic Phonetics",
+          "match": "semantic",
+          "similarity": 0.7747,
+          "source_record": "row 9851"
+        },
+        {
+          "course_code": "LING 581",
+          "title": "Morphology",
+          "match": "semantic",
+          "similarity": 0.7706,
+          "source_record": "row 9916"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 24.66,
+        "cpu_percent_max": 34.0,
+        "ram_used_gb_mean": 27.47,
+        "ollama_rss_gb_mean": 4.88,
+        "gpu_percent_mean": 2.82,
+        "gpu_percent_max": 6.52,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:50.751923Z"
+    },
+    {
+      "question_id": "prerequisites-03",
+      "category": "prerequisites",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "What are the prerequisites for MUSIC 590?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists no prerequisites for MUSIC 590.",
+      "generated_answer": "MUSIC 590 has no prerequisites listed.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.9007,
+        "semantic_similarity": 0.9504,
+        "token_f1": 0.6667,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.18,
+        "database_ms": 3.72,
+        "embedding_ms": 44.7,
+        "embedding_cached": false,
+        "retrieval_ms": 162.56,
+        "prompt_ms": 0.06,
+        "model_load_ms": 20.92,
+        "prompt_eval_ms": 993.01,
+        "generation_ms": 2049.8,
+        "first_activity_ms": 2023.56,
+        "ttft_ms": 3357.91,
+        "thinking_ms": 1334.35,
+        "request_sent_ms": 212.39,
+        "total_ms": 4077.39,
+        "prompt_tokens": 593,
+        "output_tokens": 33,
+        "tokens_per_second": 16.1
+      },
+      "retrieved": [
+        {
+          "course_code": "MUSIC 590",
+          "title": "Keyboard and Doctoral Lecture Recital or Concerto Recital",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 11359"
+        },
+        {
+          "course_code": "MUSICP 590",
+          "title": "Private Instruction: Timpani",
+          "match": "semantic",
+          "similarity": 0.772,
+          "source_record": "row 11500"
+        },
+        {
+          "course_code": "MUSIC 306",
+          "title": "Second-Year Ear-Training III",
+          "match": "semantic",
+          "similarity": 0.7663,
+          "source_record": "row 11214"
+        },
+        {
+          "course_code": "MUSIC 543",
+          "title": "Music and Community",
+          "match": "semantic",
+          "similarity": 0.7659,
+          "source_record": "row 11342"
+        },
+        {
+          "course_code": "MUSIC 300",
+          "title": "Fundamentals of Music Technology",
+          "match": "semantic",
+          "similarity": 0.7603,
+          "source_record": "row 11208"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 22.35,
+        "cpu_percent_max": 31.8,
+        "ram_used_gb_mean": 27.51,
+        "ollama_rss_gb_mean": 4.97,
+        "gpu_percent_mean": 4.0,
+        "gpu_percent_max": 8.85,
+        "gpu_measured": true,
+        "samples": 8
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:01:54.955837Z"
+    },
+    {
+      "question_id": "existence-01",
+      "category": "existence",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Is URBDP 564 offered?",
+      "setup_question": null,
+      "reference_answer": "Yes, URBDP 564 (Planning History, Theory, and Ethics) is in the University of Washington catalog.",
+      "generated_answer": "Yes, URBDP 564 is in the University of Washington catalog (Planning History, Theory, Ethics).",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7718,
+        "semantic_similarity": 0.994,
+        "token_f1": 1.0,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.15,
+        "database_ms": 3.21,
+        "embedding_ms": 47.76,
+        "embedding_cached": false,
+        "retrieval_ms": 162.88,
+        "prompt_ms": 0.04,
+        "model_load_ms": 15.67,
+        "prompt_eval_ms": 829.03,
+        "generation_ms": 3178.76,
+        "first_activity_ms": 1729.12,
+        "ttft_ms": 3260.36,
+        "thinking_ms": 1531.24,
+        "request_sent_ms": 215.51,
+        "total_ms": 4910.15,
+        "prompt_tokens": 388,
+        "output_tokens": 46,
+        "tokens_per_second": 14.47
+      },
+      "retrieved": [
+        {
+          "course_code": "URBDP 564",
+          "title": "Planning History, Theory, and Ethics",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 15286"
+        },
+        {
+          "course_code": "URBDP 566",
+          "title": "Infrastructure and Community Facilities",
+          "match": "semantic",
+          "similarity": 0.7338,
+          "source_record": "row 15288"
+        },
+        {
+          "course_code": "URBDP 561",
+          "title": "Urban Economics and Public Policy",
+          "match": "semantic",
+          "similarity": 0.726,
+          "source_record": "row 15284"
+        },
+        {
+          "course_code": "URBDP 568",
+          "title": "Real Estate Feasibility",
+          "match": "semantic",
+          "similarity": 0.7193,
+          "source_record": "row 15290"
+        },
+        {
+          "course_code": "URBDP 554",
+          "title": "Real Estate Finance and Investment",
+          "match": "semantic",
+          "similarity": 0.7126,
+          "source_record": "row 15277"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 35.97,
+        "cpu_percent_max": 52.6,
+        "ram_used_gb_mean": 27.61,
+        "ollama_rss_gb_mean": 5.07,
+        "gpu_percent_mean": 6.18,
+        "gpu_percent_max": 9.77,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:00.032336Z"
+    },
+    {
+      "question_id": "existence-02",
+      "category": "existence",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Is CHEM 593 offered?",
+      "setup_question": null,
+      "reference_answer": "Yes, CHEM 593 (Seminar in Organic Chemistry) is in the University of Washington catalog.",
+      "generated_answer": "Yes, CHEM 593 is in the University of Washington catalog (Seminar in Organic Chemistry, 1).",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7883,
+        "semantic_similarity": 0.9933,
+        "token_f1": 0.9474,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.15,
+        "database_ms": 4.67,
+        "embedding_ms": 57.88,
+        "embedding_cached": false,
+        "retrieval_ms": 164.29,
+        "prompt_ms": 0.05,
+        "model_load_ms": 17.94,
+        "prompt_eval_ms": 1030.06,
+        "generation_ms": 3264.68,
+        "first_activity_ms": 1703.48,
+        "ttft_ms": 3142.53,
+        "thinking_ms": 1439.05,
+        "request_sent_ms": 227.98,
+        "total_ms": 4970.95,
+        "prompt_tokens": 383,
+        "output_tokens": 46,
+        "tokens_per_second": 14.09
+      },
+      "retrieved": [
+        {
+          "course_code": "CHEM 593",
+          "title": "Seminar in Organic Chemistry",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 3546"
+        },
+        {
+          "course_code": "B CHEM 493",
+          "title": "Advanced Topics in Chemistry",
+          "match": "semantic",
+          "similarity": 0.7423,
+          "source_record": "row 202"
+        },
+        {
+          "course_code": "CHEM E 593",
+          "title": "Advanced Surface Analysis",
+          "match": "semantic",
+          "similarity": 0.7234,
+          "source_record": "row 3611"
+        },
+        {
+          "course_code": "CHEM E 599",
+          "title": "Current Topics in Chemical Engineering",
+          "match": "semantic",
+          "similarity": 0.7193,
+          "source_record": "row 3612"
+        },
+        {
+          "course_code": "CHEM 597",
+          "title": "Seminar in Molecular Engineering",
+          "match": "semantic",
+          "similarity": 0.711,
+          "source_record": "row 3548"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 38.29,
+        "cpu_percent_max": 63.0,
+        "ram_used_gb_mean": 27.67,
+        "ollama_rss_gb_mean": 5.13,
+        "gpu_percent_mean": 14.45,
+        "gpu_percent_max": 26.35,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:05.185489Z"
+    },
+    {
+      "question_id": "existence-03",
+      "category": "existence",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Is GWSS 496 offered?",
+      "setup_question": null,
+      "reference_answer": "Yes, GWSS 496 (Global Feminisms: International and Indigenous Communities) is in the University of Washington catalog.",
+      "generated_answer": "Yes, GWSS 496 is in the University of Washington catalog (Global Feminisms: International and Indigenous Communities).",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7572,
+        "semantic_similarity": 0.9939,
+        "token_f1": 1.0,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.14,
+        "database_ms": 3.77,
+        "embedding_ms": 47.06,
+        "embedding_cached": false,
+        "retrieval_ms": 176.57,
+        "prompt_ms": 0.04,
+        "model_load_ms": 14.86,
+        "prompt_eval_ms": 1017.0,
+        "generation_ms": 2960.13,
+        "first_activity_ms": 1774.63,
+        "ttft_ms": 3028.35,
+        "thinking_ms": 1253.72,
+        "request_sent_ms": 228.64,
+        "total_ms": 4736.05,
+        "prompt_tokens": 484,
+        "output_tokens": 46,
+        "tokens_per_second": 15.54
+      },
+      "retrieved": [
+        {
+          "course_code": "GWSS 496",
+          "title": "Global Feminisms: International and Indigenous Communities",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 7356"
+        },
+        {
+          "course_code": "GWSS 596",
+          "title": "Preceptorial for Women Studies Graduate Students",
+          "match": "semantic",
+          "similarity": 0.6933,
+          "source_record": "row 7382"
+        },
+        {
+          "course_code": "GWSS 497",
+          "title": "Fieldwork in Women Studies",
+          "match": "semantic",
+          "similarity": 0.6895,
+          "source_record": "row 7357"
+        },
+        {
+          "course_code": "GWSS 499",
+          "title": "Undergraduate Research",
+          "match": "semantic",
+          "similarity": 0.6893,
+          "source_record": "row 7358"
+        },
+        {
+          "course_code": "GWSS 494",
+          "title": "Women Studies Capstone",
+          "match": "semantic",
+          "similarity": 0.6868,
+          "source_record": "row 7354"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 30.88,
+        "cpu_percent_max": 46.3,
+        "ram_used_gb_mean": 27.66,
+        "ollama_rss_gb_mean": 5.2,
+        "gpu_percent_mean": 7.09,
+        "gpu_percent_max": 12.4,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:10.046651Z"
+    },
+    {
+      "question_id": "invalid_course-01",
+      "category": "invalid_course",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Is TPSYCH 736 a course I can take here?",
+      "setup_question": null,
+      "reference_answer": "No. TPSYCH 736 is not in the active catalog.",
+      "generated_answer": "TPSYCH 736 is not in the University of Washington catalog.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": true,
+          "abstained": false
+        },
+        "relevance": 0.7265,
+        "semantic_similarity": 0.831,
+        "token_f1": 0.6667,
+        "retrieval_precision": null,
+        "retrieval_recall": null,
+        "retrieved": 4,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.18,
+        "database_ms": 0.01,
+        "embedding_ms": 42.98,
+        "embedding_cached": false,
+        "retrieval_ms": 156.42,
+        "prompt_ms": 0.03,
+        "model_load_ms": 13.29,
+        "prompt_eval_ms": 828.7,
+        "generation_ms": 2387.52,
+        "first_activity_ms": 1513.16,
+        "ttft_ms": 2879.16,
+        "thinking_ms": 1366.0,
+        "request_sent_ms": 200.35,
+        "total_ms": 3902.98,
+        "prompt_tokens": 408,
+        "output_tokens": 39,
+        "tokens_per_second": 16.33
+      },
+      "retrieved": [
+        {
+          "course_code": "TPSYCH 346",
+          "title": "Skepticism and Critical Thinking",
+          "match": "semantic",
+          "similarity": 0.7413,
+          "source_record": "row 16746"
+        },
+        {
+          "course_code": "TPSYCH 496",
+          "title": "Psychology Internship",
+          "match": "semantic",
+          "similarity": 0.7305,
+          "source_record": "row 16780"
+        },
+        {
+          "course_code": "TPSYCH 421",
+          "title": "Social Psychology, Law, and Society",
+          "match": "semantic",
+          "similarity": 0.7279,
+          "source_record": "row 16769"
+        },
+        {
+          "course_code": "TPSYCH 306",
+          "title": "Community Psychology, Research, and Action",
+          "match": "semantic",
+          "similarity": 0.7191,
+          "source_record": "row 16730"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 28.49,
+        "cpu_percent_max": 33.3,
+        "ram_used_gb_mean": 27.78,
+        "ollama_rss_gb_mean": 5.27,
+        "gpu_percent_mean": 5.87,
+        "gpu_percent_max": 9.11,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:14.054818Z"
+    },
+    {
+      "question_id": "invalid_course-02",
+      "category": "invalid_course",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Is SWED 530 a course I can take here?",
+      "setup_question": null,
+      "reference_answer": "No. SWED 530 is not in the active catalog.",
+      "generated_answer": "SWED 530 is not in the University of Washington catalog.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": true,
+          "abstained": false
+        },
+        "relevance": 0.7028,
+        "semantic_similarity": 0.8194,
+        "token_f1": 0.6667,
+        "retrieval_precision": null,
+        "retrieval_recall": null,
+        "retrieved": 4,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.2,
+        "database_ms": 0.01,
+        "embedding_ms": 41.84,
+        "embedding_cached": false,
+        "retrieval_ms": 154.58,
+        "prompt_ms": 0.05,
+        "model_load_ms": 12.91,
+        "prompt_eval_ms": 504.64,
+        "generation_ms": 2107.45,
+        "first_activity_ms": 1130.65,
+        "ttft_ms": 2333.63,
+        "thinking_ms": 1202.98,
+        "request_sent_ms": 197.58,
+        "total_ms": 3241.23,
+        "prompt_tokens": 323,
+        "output_tokens": 36,
+        "tokens_per_second": 17.08
+      },
+      "retrieved": [
+        {
+          "course_code": "SWED 510",
+          "title": "Graduate Level Proficiency in Swedish",
+          "match": "semantic",
+          "similarity": 0.7828,
+          "source_record": "row 15126"
+        },
+        {
+          "course_code": "SWED 150",
+          "title": "Intensive First-Year Swedish",
+          "match": "semantic",
+          "similarity": 0.7387,
+          "source_record": "row 15113"
+        },
+        {
+          "course_code": "SWED 203",
+          "title": "Second-Year Swedish",
+          "match": "semantic",
+          "similarity": 0.7382,
+          "source_record": "row 15117"
+        },
+        {
+          "course_code": "SWED 490",
+          "title": "Supervised Reading",
+          "match": "semantic",
+          "similarity": 0.7377,
+          "source_record": "row 15125"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 21.38,
+        "cpu_percent_max": 28.6,
+        "ram_used_gb_mean": 27.82,
+        "ollama_rss_gb_mean": 5.34,
+        "gpu_percent_mean": 0.53,
+        "gpu_percent_max": 2.06,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:17.434533Z"
+    },
+    {
+      "question_id": "invalid_course-03",
+      "category": "invalid_course",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Is TCOM 660 a course I can take here?",
+      "setup_question": null,
+      "reference_answer": "No. TCOM 660 is not in the active catalog.",
+      "generated_answer": "Yes, TCOM 660 is in the University of Washington catalog (dataset version 1).",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7433,
+        "semantic_similarity": 0.811,
+        "token_f1": 0.4,
+        "retrieval_precision": null,
+        "retrieval_recall": null,
+        "retrieved": 4,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.2,
+        "database_ms": 0.01,
+        "embedding_ms": 54.11,
+        "embedding_cached": false,
+        "retrieval_ms": 160.51,
+        "prompt_ms": 0.04,
+        "model_load_ms": 16.08,
+        "prompt_eval_ms": 683.78,
+        "generation_ms": 2499.05,
+        "first_activity_ms": 1360.03,
+        "ttft_ms": 2591.98,
+        "thinking_ms": 1231.95,
+        "request_sent_ms": 215.85,
+        "total_ms": 3860.72,
+        "prompt_tokens": 345,
+        "output_tokens": 42,
+        "tokens_per_second": 16.81
+      },
+      "retrieved": [
+        {
+          "course_code": "TCOM 460",
+          "title": "Communication and National Development",
+          "match": "semantic",
+          "similarity": 0.7365,
+          "source_record": "row 16416"
+        },
+        {
+          "course_code": "TCOM 380",
+          "title": "Political Economy of the Media",
+          "match": "semantic",
+          "similarity": 0.7191,
+          "source_record": "row 16409"
+        },
+        {
+          "course_code": "TCOM 480",
+          "title": "Critical Media Industry Studies",
+          "match": "semantic",
+          "similarity": 0.7146,
+          "source_record": "row 16422"
+        },
+        {
+          "course_code": "TCOM 440",
+          "title": "Advertising and Consumer Culture",
+          "match": "semantic",
+          "similarity": 0.7111,
+          "source_record": "row 16413"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 22.23,
+        "cpu_percent_max": 34.1,
+        "ram_used_gb_mean": 27.78,
+        "ollama_rss_gb_mean": 5.39,
+        "gpu_percent_mean": 2.18,
+        "gpu_percent_max": 6.54,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:21.413292Z"
+    },
+    {
+      "question_id": "missing_information-01",
+      "category": "missing_information",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Which department offers TCES 430?",
+      "setup_question": null,
+      "reference_answer": "The catalog does not provide the department for TCES 430.",
+      "generated_answer": "TCES 430 is in the University of Washington catalog with no department listed.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": true,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.8009,
+        "semantic_similarity": 0.8906,
+        "token_f1": 0.5333,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.09,
+        "database_ms": 2.23,
+        "embedding_ms": 50.3,
+        "embedding_cached": false,
+        "retrieval_ms": 160.94,
+        "prompt_ms": 0.04,
+        "model_load_ms": 15.09,
+        "prompt_eval_ms": 707.37,
+        "generation_ms": 2597.04,
+        "first_activity_ms": 1314.36,
+        "ttft_ms": 2841.99,
+        "thinking_ms": 1527.63,
+        "request_sent_ms": 214.4,
+        "total_ms": 3913.3,
+        "prompt_tokens": 440,
+        "output_tokens": 44,
+        "tokens_per_second": 16.94
+      },
+      "retrieved": [
+        {
+          "course_code": "TCES 430",
+          "title": "Microprocessor System Design",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 16358"
+        },
+        {
+          "course_code": "TCSS 430",
+          "title": "Networking and Distributed Systems",
+          "match": "semantic",
+          "similarity": 0.6967,
+          "source_record": "row 16448"
+        },
+        {
+          "course_code": "TCOM 430",
+          "title": "Global Networks, Local Identities",
+          "match": "semantic",
+          "similarity": 0.6934,
+          "source_record": "row 16412"
+        },
+        {
+          "course_code": "T MKTG 430",
+          "title": "Retailing",
+          "match": "semantic",
+          "similarity": 0.6859,
+          "source_record": "row 16108"
+        },
+        {
+          "course_code": "TCES 421",
+          "title": "Digital Integrated Circuit Design",
+          "match": "semantic",
+          "similarity": 0.678,
+          "source_record": "row 16357"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 19.94,
+        "cpu_percent_max": 25.0,
+        "ram_used_gb_mean": 27.8,
+        "ollama_rss_gb_mean": 5.45,
+        "gpu_percent_mean": 0.0,
+        "gpu_percent_max": 0.0,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:25.439979Z"
+    },
+    {
+      "question_id": "missing_information-02",
+      "category": "missing_information",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Which department offers SOC 589?",
+      "setup_question": null,
+      "reference_answer": "The catalog does not provide the department for SOC 589.",
+      "generated_answer": "The catalog does not list a department for SOC 589.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": true,
+          "abstained": false
+        },
+        "relevance": 0.8509,
+        "semantic_similarity": 0.9846,
+        "token_f1": 0.8571,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.16,
+        "database_ms": 2.41,
+        "embedding_ms": 43.53,
+        "embedding_cached": false,
+        "retrieval_ms": 149.09,
+        "prompt_ms": 0.06,
+        "model_load_ms": 19.51,
+        "prompt_eval_ms": 671.8,
+        "generation_ms": 2461.97,
+        "first_activity_ms": 1313.15,
+        "ttft_ms": 2733.72,
+        "thinking_ms": 1420.57,
+        "request_sent_ms": 196.29,
+        "total_ms": 3779.85,
+        "prompt_tokens": 349,
+        "output_tokens": 38,
+        "tokens_per_second": 15.43
+      },
+      "retrieved": [
+        {
+          "course_code": "SOC 589",
+          "title": "Special Topics in Macrosociology",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 14486"
+        },
+        {
+          "course_code": "SOC 586",
+          "title": "Special Topics in Organization and Industrial Sociology",
+          "match": "semantic",
+          "similarity": 0.7497,
+          "source_record": "row 14483"
+        },
+        {
+          "course_code": "SOC 588",
+          "title": "Special Topics in Stratification and Race Relations",
+          "match": "semantic",
+          "similarity": 0.7392,
+          "source_record": "row 14485"
+        },
+        {
+          "course_code": "SOC 587",
+          "title": "Special Topics in Deviance and Social Control",
+          "match": "semantic",
+          "similarity": 0.7391,
+          "source_record": "row 14484"
+        },
+        {
+          "course_code": "SOC W 589",
+          "title": "Social Work Practice With Families",
+          "match": "semantic",
+          "similarity": 0.7349,
+          "source_record": "row 14569"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 30.16,
+        "cpu_percent_max": 48.5,
+        "ram_used_gb_mean": 27.84,
+        "ollama_rss_gb_mean": 5.52,
+        "gpu_percent_mean": 0.8,
+        "gpu_percent_max": 2.61,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:29.341759Z"
+    },
+    {
+      "question_id": "missing_information-03",
+      "category": "missing_information",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Which department offers HSTAS 481?",
+      "setup_question": null,
+      "reference_answer": "The catalog does not provide the department for HSTAS 481.",
+      "generated_answer": "HSTAS 481 is listed as History of Pre-Modern Korea. The catalog does not give a department for this course (only shows it).",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": true,
+          "abstained": false
+        },
+        "relevance": 0.7555,
+        "semantic_similarity": 0.8125,
+        "token_f1": 0.5455,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.16,
+        "database_ms": 2.81,
+        "embedding_ms": 46.48,
+        "embedding_cached": false,
+        "retrieval_ms": 173.83,
+        "prompt_ms": 0.06,
+        "model_load_ms": 17.1,
+        "prompt_eval_ms": 868.28,
+        "generation_ms": 3252.86,
+        "first_activity_ms": 1551.95,
+        "ttft_ms": 2700.28,
+        "thinking_ms": 1148.33,
+        "request_sent_ms": 224.81,
+        "total_ms": 4806.08,
+        "prompt_tokens": 396,
+        "output_tokens": 51,
+        "tokens_per_second": 15.68
+      },
+      "retrieved": [
+        {
+          "course_code": "HSTAS 481",
+          "title": "History of Pre-Modern Korea",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 7902"
+        },
+        {
+          "course_code": "HSTAS 484",
+          "title": "Korea in the Japanese Empire",
+          "match": "semantic",
+          "similarity": 0.7237,
+          "source_record": "row 7904"
+        },
+        {
+          "course_code": "HSTAS 482",
+          "title": "History of Modern Korea",
+          "match": "semantic",
+          "similarity": 0.707,
+          "source_record": "row 7903"
+        },
+        {
+          "course_code": "HSTAS 561",
+          "title": "Field Course in Chinese History: 1276-1895",
+          "match": "semantic",
+          "similarity": 0.704,
+          "source_record": "row 7924"
+        },
+        {
+          "course_code": "HSTAS 541",
+          "title": "Economic and Social History of Japan to 1900",
+          "match": "semantic",
+          "similarity": 0.6988,
+          "source_record": "row 7916"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 31.38,
+        "cpu_percent_max": 43.9,
+        "ram_used_gb_mean": 27.95,
+        "ollama_rss_gb_mean": 5.58,
+        "gpu_percent_mean": 5.64,
+        "gpu_percent_max": 9.9,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:34.284839Z"
+    },
+    {
+      "question_id": "mandatory-01",
+      "category": "mandatory",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Are all the listed prerequisites for A A 420 mandatory?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "generated_answer": "The catalog lists these prerequisites without saying whether all are required or whether some are alternatives: A A 301, A A 310, A A 332, A A 360. It does not say whether all are mandatory.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": true,
+          "abstained": false,
+          "says_unspecified": true,
+          "says_alternatives": true,
+          "says_all_required": false
+        },
+        "relevance": 0.7249,
+        "semantic_similarity": 0.9269,
+        "token_f1": 0.6857,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.18,
+        "database_ms": 2.68,
+        "embedding_ms": 42.29,
+        "embedding_cached": false,
+        "retrieval_ms": 161.25,
+        "prompt_ms": 0.04,
+        "model_load_ms": 14.0,
+        "prompt_eval_ms": 1017.42,
+        "generation_ms": 8086.05,
+        "first_activity_ms": 1747.32,
+        "ttft_ms": 5020.55,
+        "thinking_ms": 3273.23,
+        "request_sent_ms": 207.38,
+        "total_ms": 9835.14,
+        "prompt_tokens": 522,
+        "output_tokens": 87,
+        "tokens_per_second": 10.76
+      },
+      "retrieved": [
+        {
+          "course_code": "A A 420",
+          "title": "Spacecraft and Space Systems Design I",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 1260"
+        },
+        {
+          "course_code": "THLEAD 420",
+          "title": "Healthcare Accreditation and Legal Issues",
+          "match": "semantic",
+          "similarity": 0.7697,
+          "source_record": "row 16583"
+        },
+        {
+          "course_code": "MUHST 420",
+          "title": "Authenticity and Performance",
+          "match": "semantic",
+          "similarity": 0.7675,
+          "source_record": "row 11006"
+        },
+        {
+          "course_code": "B HLTH 420",
+          "title": "Women's Global Health and Human Rights",
+          "match": "semantic",
+          "similarity": 0.7576,
+          "source_record": "row 447"
+        },
+        {
+          "course_code": "NURS 420",
+          "title": "Promoting Community and Public Health",
+          "match": "semantic",
+          "similarity": 0.7568,
+          "source_record": "row 11907"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 42.14,
+        "cpu_percent_max": 65.6,
+        "ram_used_gb_mean": 28.43,
+        "ollama_rss_gb_mean": 5.65,
+        "gpu_percent_mean": 8.41,
+        "gpu_percent_max": 14.25,
+        "gpu_measured": true,
+        "samples": 19
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:44.256248Z"
+    },
+    {
+      "question_id": "mandatory-02",
+      "category": "mandatory",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Are all the listed prerequisites for BIOL 410 mandatory?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "generated_answer": "The catalog lists these prerequisites for BIOL 410 without indicating whether all are required or whether some are alternatives.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false,
+          "says_unspecified": true,
+          "says_alternatives": true,
+          "says_all_required": false
+        },
+        "relevance": 0.888,
+        "semantic_similarity": 0.8667,
+        "token_f1": 0.6667,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.17,
+        "database_ms": 3.47,
+        "embedding_ms": 51.49,
+        "embedding_cached": false,
+        "retrieval_ms": 167.78,
+        "prompt_ms": 0.05,
+        "model_load_ms": 19.7,
+        "prompt_eval_ms": 1476.77,
+        "generation_ms": 9617.08,
+        "first_activity_ms": 2469.34,
+        "ttft_ms": 4141.0,
+        "thinking_ms": 1671.66,
+        "request_sent_ms": 223.91,
+        "total_ms": 12089.7,
+        "prompt_tokens": 679,
+        "output_tokens": 136,
+        "tokens_per_second": 14.14
+      },
+      "retrieved": [
+        {
+          "course_code": "BIOL 410",
+          "title": "Current Topics in Molecular and Cellular Biology Research",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 2875"
+        },
+        {
+          "course_code": "BIOL 380",
+          "title": "Biomedical Advances and Society",
+          "match": "semantic",
+          "similarity": 0.7969,
+          "source_record": "row 2862"
+        },
+        {
+          "course_code": "MICROM 410",
+          "title": "Fundamentals of General Microbiology I",
+          "match": "semantic",
+          "similarity": 0.7904,
+          "source_record": "row 10754"
+        },
+        {
+          "course_code": "BIOL 360",
+          "title": "Cellular Anatomy",
+          "match": "semantic",
+          "similarity": 0.7838,
+          "source_record": "row 2861"
+        },
+        {
+          "course_code": "G H 410",
+          "title": "Advanced Biologic Principles of Global Diseases",
+          "match": "semantic",
+          "similarity": 0.7832,
+          "source_record": "row 6834"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 30.7,
+        "cpu_percent_max": 39.3,
+        "ram_used_gb_mean": 29.09,
+        "ollama_rss_gb_mean": 5.74,
+        "gpu_percent_mean": 7.71,
+        "gpu_percent_max": 16.06,
+        "gpu_measured": true,
+        "samples": 23
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:02:56.524540Z"
+    },
+    {
+      "question_id": "mandatory-03",
+      "category": "mandatory",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "Are all the listed prerequisites for CFRM 415 mandatory?",
+      "setup_question": null,
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "generated_answer": "The catalog lists these prerequisites for CFRM 415: CFRM 405, CFRM 410. It does not say whether all are required or whether some are alternatives.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "CFRM405",
+            "CFRM410"
+          ],
+          "unsupported_codes": [],
+          "negative": true,
+          "abstained": false,
+          "says_unspecified": true,
+          "says_alternatives": true,
+          "says_all_required": false
+        },
+        "relevance": 0.9006,
+        "semantic_similarity": 0.8207,
+        "token_f1": 0.75,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.21,
+        "database_ms": 3.57,
+        "embedding_ms": 61.06,
+        "embedding_cached": false,
+        "retrieval_ms": 164.7,
+        "prompt_ms": 0.04,
+        "model_load_ms": 20.89,
+        "prompt_eval_ms": 793.35,
+        "generation_ms": 5060.08,
+        "first_activity_ms": 2231.84,
+        "ttft_ms": 4345.2,
+        "thinking_ms": 2113.36,
+        "request_sent_ms": 230.67,
+        "total_ms": 7295.29,
+        "prompt_tokens": 427,
+        "output_tokens": 74,
+        "tokens_per_second": 14.62
+      },
+      "retrieved": [
+        {
+          "course_code": "CFRM 415",
+          "title": "Introduction to Financial Markets",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 3407"
+        },
+        {
+          "course_code": "CFRM 405",
+          "title": "Mathematical Methods for Quantitative Finance",
+          "match": "semantic",
+          "similarity": 0.8172,
+          "source_record": "row 3405"
+        },
+        {
+          "course_code": "CFRM 410",
+          "title": "Probability and Statistics for Computational Finance",
+          "match": "semantic",
+          "similarity": 0.812,
+          "source_record": "row 3406"
+        },
+        {
+          "course_code": "CFRM 425",
+          "title": "R Programming for Quantitative Finance",
+          "match": "semantic",
+          "similarity": 0.7911,
+          "source_record": "row 3409"
+        },
+        {
+          "course_code": "CFRM 600",
+          "title": "Independent Research or Study",
+          "match": "semantic",
+          "similarity": 0.7694,
+          "source_record": "row 3433"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 33.62,
+        "cpu_percent_max": 52.9,
+        "ram_used_gb_mean": 29.35,
+        "ollama_rss_gb_mean": 5.85,
+        "gpu_percent_mean": 11.31,
+        "gpu_percent_max": 30.45,
+        "gpu_measured": true,
+        "samples": 14
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:03:03.956632Z"
+    },
+    {
+      "question_id": "credits-01",
+      "category": "credits",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "How many credit hours does ENGL 314 carry?",
+      "setup_question": null,
+      "reference_answer": "ENGL 314 is listed as 5.",
+      "generated_answer": "ENGL 314 carries 5.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7943,
+        "semantic_similarity": 0.9063,
+        "token_f1": 0.75,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.2,
+        "database_ms": 3.28,
+        "embedding_ms": 50.97,
+        "embedding_cached": false,
+        "retrieval_ms": 179.19,
+        "prompt_ms": 0.05,
+        "model_load_ms": 19.88,
+        "prompt_eval_ms": 716.38,
+        "generation_ms": 1671.64,
+        "first_activity_ms": 1476.11,
+        "ttft_ms": 2486.42,
+        "thinking_ms": 1010.31,
+        "request_sent_ms": 234.75,
+        "total_ms": 3149.61,
+        "prompt_tokens": 412,
+        "output_tokens": 27,
+        "tokens_per_second": 16.15
+      },
+      "retrieved": [
+        {
+          "course_code": "ENGL 314",
+          "title": "Transatlantic Literature and Culture",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 5756"
+        },
+        {
+          "course_code": "ENGL 324",
+          "title": "Shakespeare After 1603",
+          "match": "semantic",
+          "similarity": 0.6897,
+          "source_record": "row 5766"
+        },
+        {
+          "course_code": "ENGL 357",
+          "title": "Jewish American Literature and Culture",
+          "match": "semantic",
+          "similarity": 0.6887,
+          "source_record": "row 5799"
+        },
+        {
+          "course_code": "ENGL 322",
+          "title": "English Literature: The Elizabethan Age",
+          "match": "semantic",
+          "similarity": 0.6869,
+          "source_record": "row 5764"
+        },
+        {
+          "course_code": "AAS 314",
+          "title": "Ethnography, Transnationalism, and Community in Island Southeast Asia/Asian America",
+          "match": "semantic",
+          "similarity": 0.6861,
+          "source_record": "row 1379"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 23.5,
+        "cpu_percent_max": 32.8,
+        "ram_used_gb_mean": 29.25,
+        "ollama_rss_gb_mean": 5.93,
+        "gpu_percent_mean": 2.8,
+        "gpu_percent_max": 4.32,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:03:07.212425Z"
+    },
+    {
+      "question_id": "credits-02",
+      "category": "credits",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "How many credit hours does UCONJ 422 carry?",
+      "setup_question": null,
+      "reference_answer": "UCONJ 422 is listed as 2.",
+      "generated_answer": "UCONJ 422 carries 2.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7607,
+        "semantic_similarity": 0.8564,
+        "token_f1": 0.75,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.18,
+        "database_ms": 2.74,
+        "embedding_ms": 43.67,
+        "embedding_cached": false,
+        "retrieval_ms": 150.85,
+        "prompt_ms": 0.05,
+        "model_load_ms": 16.7,
+        "prompt_eval_ms": 654.06,
+        "generation_ms": 1810.82,
+        "first_activity_ms": 1280.77,
+        "ttft_ms": 2371.57,
+        "thinking_ms": 1090.8,
+        "request_sent_ms": 198.54,
+        "total_ms": 3094.17,
+        "prompt_tokens": 359,
+        "output_tokens": 29,
+        "tokens_per_second": 16.01
+      },
+      "retrieved": [
+        {
+          "course_code": "UCONJ 422",
+          "title": "Sexually Transmitted Diseases: An Overview",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 15196"
+        },
+        {
+          "course_code": "UCONJ 412",
+          "title": "The Family in Later Life",
+          "match": "semantic",
+          "similarity": 0.6841,
+          "source_record": "row 15193"
+        },
+        {
+          "course_code": "UCONJ 411",
+          "title": "Psychology of Aging",
+          "match": "semantic",
+          "similarity": 0.6755,
+          "source_record": "row 15192"
+        },
+        {
+          "course_code": "UCONJ 442",
+          "title": "Social and Cultural Aspects of Aging",
+          "match": "semantic",
+          "similarity": 0.6666,
+          "source_record": "row 15198"
+        },
+        {
+          "course_code": "UCONJ 413",
+          "title": "Current Issues in Aging",
+          "match": "semantic",
+          "similarity": 0.6651,
+          "source_record": "row 15194"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 36.32,
+        "cpu_percent_max": 75.0,
+        "ram_used_gb_mean": 29.19,
+        "ollama_rss_gb_mean": 5.99,
+        "gpu_percent_mean": 3.09,
+        "gpu_percent_max": 4.88,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:03:10.419086Z"
+    },
+    {
+      "question_id": "credits-03",
+      "category": "credits",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "How many credit hours does B PHYS 114 carry?",
+      "setup_question": null,
+      "reference_answer": "B PHYS 114 is listed as 4.",
+      "generated_answer": "B PHYS 114 carries 4.",
+      "metrics": {
+        "correctness": 0.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7444,
+        "semantic_similarity": 0.8836,
+        "token_f1": 0.8,
+        "retrieval_precision": 0.1667,
+        "retrieval_recall": 1.0,
+        "retrieved": 6,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.2,
+        "database_ms": 4.64,
+        "embedding_ms": 44.78,
+        "embedding_cached": false,
+        "retrieval_ms": 157.15,
+        "prompt_ms": 0.04,
+        "model_load_ms": 24.61,
+        "prompt_eval_ms": 1306.73,
+        "generation_ms": 1850.76,
+        "first_activity_ms": 1939.47,
+        "ttft_ms": 3028.61,
+        "thinking_ms": 1089.14,
+        "request_sent_ms": 207.7,
+        "total_ms": 3791.8,
+        "prompt_tokens": 663,
+        "output_tokens": 27,
+        "tokens_per_second": 14.59
+      },
+      "retrieved": [
+        {
+          "course_code": "PHYS 114",
+          "title": "General Physics",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 12947"
+        },
+        {
+          "course_code": "B PHYS 114",
+          "title": "General Physics",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 584"
+        },
+        {
+          "course_code": "B PHYS 484",
+          "title": "Physics, Society and Industry",
+          "match": "semantic",
+          "similarity": 0.7308,
+          "source_record": "row 615"
+        },
+        {
+          "course_code": "B PHYS 115",
+          "title": "General Physics",
+          "match": "semantic",
+          "similarity": 0.7199,
+          "source_record": "row 585"
+        },
+        {
+          "course_code": "B PHYS 116",
+          "title": "General Physics",
+          "match": "semantic",
+          "similarity": 0.7102,
+          "source_record": "row 586"
+        },
+        {
+          "course_code": "B PHYS 117",
+          "title": "General Physics Laboratory",
+          "match": "semantic",
+          "similarity": 0.7071,
+          "source_record": "row 587"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 22.31,
+        "cpu_percent_max": 34.0,
+        "ram_used_gb_mean": 29.32,
+        "ollama_rss_gb_mean": 6.05,
+        "gpu_percent_mean": 13.57,
+        "gpu_percent_max": 35.95,
+        "gpu_measured": true,
+        "samples": 7
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:03:14.345344Z"
+    },
+    {
+      "question_id": "follow_up-01",
+      "category": "follow_up",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "What do I have to complete before it?",
+      "setup_question": "I am thinking about taking SOC 568. What is it?",
+      "reference_answer": "SOC 568 requires SOC 518.",
+      "generated_answer": "SOC 518.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "SOC518"
+          ],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7211,
+        "semantic_similarity": 0.8888,
+        "token_f1": 0.5714,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.41,
+        "database_ms": 3.8,
+        "embedding_ms": 49.1,
+        "embedding_cached": false,
+        "retrieval_ms": 159.68,
+        "prompt_ms": 0.05,
+        "model_load_ms": 17.42,
+        "prompt_eval_ms": 805.36,
+        "generation_ms": 2021.16,
+        "first_activity_ms": 1454.26,
+        "ttft_ms": 2965.3,
+        "thinking_ms": 1511.04,
+        "request_sent_ms": 214.13,
+        "total_ms": 3479.41,
+        "prompt_tokens": 417,
+        "output_tokens": 30,
+        "tokens_per_second": 14.84
+      },
+      "retrieved": [
+        {
+          "course_code": "SOC 568",
+          "title": "Social Mobility",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 14473"
+        },
+        {
+          "course_code": "SOC 518",
+          "title": "Social Stratification",
+          "match": "semantic",
+          "similarity": 0.7882,
+          "source_record": "row 14442"
+        },
+        {
+          "course_code": "SOC 368",
+          "title": "Sociology of Black Americans",
+          "match": "semantic",
+          "similarity": 0.7728,
+          "source_record": "row 14371"
+        },
+        {
+          "course_code": "SOC 468",
+          "title": "Sociology of Occupations and Professions",
+          "match": "semantic",
+          "similarity": 0.7702,
+          "source_record": "row 14408"
+        },
+        {
+          "course_code": "SOC 566",
+          "title": "Seminar in Complex Organizations",
+          "match": "semantic",
+          "similarity": 0.7669,
+          "source_record": "row 14471"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 18.47,
+        "cpu_percent_max": 29.8,
+        "ram_used_gb_mean": 29.47,
+        "ollama_rss_gb_mean": 6.22,
+        "gpu_percent_mean": 6.26,
+        "gpu_percent_max": 8.35,
+        "gpu_measured": true,
+        "samples": 6
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:03:24.077413Z"
+    },
+    {
+      "question_id": "follow_up-02",
+      "category": "follow_up",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "What do I have to complete before it?",
+      "setup_question": "I am thinking about taking ACCTG 450. What is it?",
+      "reference_answer": "ACCTG 450 requires ACCTG 321.",
+      "generated_answer": "ACCTG 450 requires ACCTG 321.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "ACCTG321"
+          ],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.77,
+        "semantic_similarity": 1.0,
+        "token_f1": 1.0,
+        "retrieval_precision": 0.2,
+        "retrieval_recall": 1.0,
+        "retrieved": 5,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.28,
+        "database_ms": 3.14,
+        "embedding_ms": 46.34,
+        "embedding_cached": false,
+        "retrieval_ms": 158.43,
+        "prompt_ms": 0.03,
+        "model_load_ms": 26.26,
+        "prompt_eval_ms": 1045.23,
+        "generation_ms": 3120.11,
+        "first_activity_ms": 1751.55,
+        "ttft_ms": 3856.96,
+        "thinking_ms": 2105.41,
+        "request_sent_ms": 208.93,
+        "total_ms": 4872.39,
+        "prompt_tokens": 532,
+        "output_tokens": 47,
+        "tokens_per_second": 15.06
+      },
+      "retrieved": [
+        {
+          "course_code": "ACCTG 450",
+          "title": "Business Taxation",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 1409"
+        },
+        {
+          "course_code": "ACCTG 490",
+          "title": "Special Topics in Accounting",
+          "match": "semantic",
+          "similarity": 0.77,
+          "source_record": "row 1413"
+        },
+        {
+          "course_code": "ACCTG 506",
+          "title": "Intensive Analysis of Accounting Principles and Practices I",
+          "match": "semantic",
+          "similarity": 0.7654,
+          "source_record": "row 1421"
+        },
+        {
+          "course_code": "ACCTG 505",
+          "title": "Intensive Analysis of Accounting Principles and Practices",
+          "match": "semantic",
+          "similarity": 0.7617,
+          "source_record": "row 1420"
+        },
+        {
+          "course_code": "ACCTG 440",
+          "title": "Accounting and Financial Management Decisions",
+          "match": "semantic",
+          "similarity": 0.7606,
+          "source_record": "row 1408"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 41.36,
+        "cpu_percent_max": 66.7,
+        "ram_used_gb_mean": 29.43,
+        "ollama_rss_gb_mean": 6.38,
+        "gpu_percent_mean": 1.39,
+        "gpu_percent_max": 2.59,
+        "gpu_measured": true,
+        "samples": 9
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:03:33.020461Z"
+    },
+    {
+      "question_id": "follow_up-03",
+      "category": "follow_up",
+      "architecture": "hybrid",
+      "model_name": "academicadvisor-lora-uw-catalog",
+      "dataset_version_id": 3,
+      "adapter_version_id": 2,
+      "question": "What do I have to complete before it?",
+      "setup_question": "I am thinking about taking T BIOL 350. What is it?",
+      "reference_answer": "The catalog lists TBIOMD 350, TMATH 110 as prerequisites for T BIOL 350, without saying whether all are required or some are alternatives.",
+      "generated_answer": "T BIOL 350 requires TBIOMD 350 and TMATH 110.",
+      "metrics": {
+        "correctness": 1.0,
+        "hallucination": false,
+        "abstained": false,
+        "detail": {
+          "mentioned_codes": [
+            "TBIOMD350",
+            "TMATH110"
+          ],
+          "unsupported_codes": [],
+          "negative": false,
+          "abstained": false
+        },
+        "relevance": 0.7783,
+        "semantic_similarity": 0.8901,
+        "token_f1": 0.56,
+        "retrieval_precision": 0.1667,
+        "retrieval_recall": 1.0,
+        "retrieved": 6,
+        "context_faithfulness": 1.0,
+        "ungrounded_codes": []
+      },
+      "timings": {
+        "preprocessing_ms": 0.28,
+        "database_ms": 3.17,
+        "embedding_ms": 47.62,
+        "embedding_cached": false,
+        "retrieval_ms": 152.76,
+        "prompt_ms": 0.03,
+        "model_load_ms": 20.79,
+        "prompt_eval_ms": 2114.05,
+        "generation_ms": 3426.8,
+        "first_activity_ms": 3636.43,
+        "ttft_ms": 5525.62,
+        "thinking_ms": 1889.19,
+        "request_sent_ms": 204.49,
+        "total_ms": 7064.55,
+        "prompt_tokens": 1057,
+        "output_tokens": 55,
+        "tokens_per_second": 16.05
+      },
+      "retrieved": [
+        {
+          "course_code": "T BIOL 350",
+          "title": "Introduction to Epidemiology",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 15553"
+        },
+        {
+          "course_code": "BIOL 350",
+          "title": "Foundations in Physiology",
+          "match": "exact",
+          "similarity": null,
+          "source_record": "row 2857"
+        },
+        {
+          "course_code": "T BIOL 304",
+          "title": "Molecular Biology",
+          "match": "semantic",
+          "similarity": 0.8012,
+          "source_record": "row 15545"
+        },
+        {
+          "course_code": "T BIOL 305",
+          "title": "Genetics and Genomics",
+          "match": "semantic",
+          "similarity": 0.7984,
+          "source_record": "row 15546"
+        },
+        {
+          "course_code": "T BIOL 340",
+          "title": "Ecology and Its Applications",
+          "match": "semantic",
+          "similarity": 0.7943,
+          "source_record": "row 15552"
+        },
+        {
+          "course_code": "T BIOL 303",
+          "title": "Cellular Biology",
+          "match": "semantic",
+          "similarity": 0.7907,
+          "source_record": "row 15544"
+        }
+      ],
+      "resources": {
+        "cpu_percent_mean": 17.81,
+        "cpu_percent_max": 28.5,
+        "ram_used_gb_mean": 29.48,
+        "ollama_rss_gb_mean": 6.61,
+        "gpu_percent_mean": 1.6,
+        "gpu_percent_max": 2.48,
+        "gpu_measured": true,
+        "samples": 13
+      },
+      "lora_seen": null,
+      "error": null,
+      "timestamp": "2026-11-20T03:03:45.466101Z"
+    }
+  ]
+}

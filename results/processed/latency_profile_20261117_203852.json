@@ -1,0 +1,318 @@
+{
+  "question": "What are the prerequisites for CS 225?",
+  "repeats": 3,
+  "architectures": {
+    "rag": {
+      "status": "COMPLETED",
+      "model": "qwen3:4b",
+      "cold": {
+        "kind": "cold",
+        "ok": true,
+        "error": null,
+        "timings": {
+          "preprocessing_ms": 0.16,
+          "database_ms": 69.8,
+          "embedding_ms": 55.36,
+          "embedding_cached": false,
+          "retrieval_ms": 1661.47,
+          "prompt_ms": 0.06,
+          "model_load_ms": 1888.12,
+          "prompt_eval_ms": 1817.91,
+          "generation_ms": 30264.15,
+          "first_activity_ms": 5634.53,
+          "ttft_ms": 33848.21,
+          "thinking_ms": 28213.68,
+          "request_sent_ms": 1792.54,
+          "total_ms": 35900.98,
+          "prompt_tokens": 1217,
+          "output_tokens": 614,
+          "tokens_per_second": 20.29
+        },
+        "resources": {
+          "cpu_percent_mean": 11.1,
+          "cpu_percent_max": 50.0,
+          "ram_used_gb_mean": 23.1,
+          "ollama_rss_gb_mean": 0.54,
+          "gpu_percent_mean": 4.84,
+          "gpu_percent_max": 13.11,
+          "gpu_measured": true,
+          "samples": 70
+        }
+      },
+      "warm_mean": {
+        "preprocessing_ms": 0.06,
+        "embedding_ms": 0.01,
+        "retrieval_ms": 79.25,
+        "database_ms": 3.12,
+        "prompt_ms": 0.04,
+        "model_load_ms": 15.13,
+        "prompt_eval_ms": 50.31,
+        "first_activity_ms": 165.9,
+        "thinking_ms": 28990.07,
+        "ttft_ms": 29155.96,
+        "generation_ms": 31108.97,
+        "total_ms": 31277.28
+      },
+      "warm_runs": [
+        {
+          "kind": "warm",
+          "ok": true,
+          "error": null,
+          "timings": {
+            "preprocessing_ms": 0.05,
+            "database_ms": 4.14,
+            "embedding_ms": 0.01,
+            "embedding_cached": true,
+            "retrieval_ms": 75.37,
+            "prompt_ms": 0.05,
+            "model_load_ms": 15.34,
+            "prompt_eval_ms": 50.03,
+            "generation_ms": 31384.57,
+            "first_activity_ms": 166.44,
+            "ttft_ms": 29491.47,
+            "thinking_ms": 29325.03,
+            "request_sent_ms": 80.29,
+            "total_ms": 31555.8,
+            "prompt_tokens": 1217,
+            "output_tokens": 614,
+            "tokens_per_second": 19.56
+          },
+          "resources": {
+            "cpu_percent_mean": 14.67,
+            "cpu_percent_max": 35.1,
+            "ram_used_gb_mean": 23.59,
+            "ollama_rss_gb_mean": 4.28,
+            "gpu_percent_mean": 5.85,
+            "gpu_percent_max": 19.93,
+            "gpu_measured": true,
+            "samples": 62
+          }
+        },
+        {
+          "kind": "warm",
+          "ok": true,
+          "error": null,
+          "timings": {
+            "preprocessing_ms": 0.08,
+            "database_ms": 3.59,
+            "embedding_ms": 0.02,
+            "embedding_cached": true,
+            "retrieval_ms": 78.02,
+            "prompt_ms": 0.03,
+            "model_load_ms": 17.1,
+            "prompt_eval_ms": 49.33,
+            "generation_ms": 30717.4,
+            "first_activity_ms": 163.15,
+            "ttft_ms": 28710.71,
+            "thinking_ms": 28547.56,
+            "request_sent_ms": 82.45,
+            "total_ms": 30881.68,
+            "prompt_tokens": 1217,
+            "output_tokens": 614,
+            "tokens_per_second": 19.99
+          },
+          "resources": {
+            "cpu_percent_mean": 8.68,
+            "cpu_percent_max": 21.1,
+            "ram_used_gb_mean": 23.52,
+            "ollama_rss_gb_mean": 4.28,
+            "gpu_percent_mean": 5.38,
+            "gpu_percent_max": 18.0,
+            "gpu_measured": true,
+            "samples": 60
+          }
+        },
+        {
+          "kind": "warm",
+          "ok": true,
+          "error": null,
+          "timings": {
+            "preprocessing_ms": 0.06,
+            "database_ms": 1.62,
+            "embedding_ms": 0.01,
+            "embedding_cached": true,
+            "retrieval_ms": 84.37,
+            "prompt_ms": 0.03,
+            "model_load_ms": 12.96,
+            "prompt_eval_ms": 51.57,
+            "generation_ms": 31224.94,
+            "first_activity_ms": 168.1,
+            "ttft_ms": 29265.71,
+            "thinking_ms": 29097.61,
+            "request_sent_ms": 86.56,
+            "total_ms": 31394.37,
+            "prompt_tokens": 1217,
+            "output_tokens": 614,
+            "tokens_per_second": 19.66
+          },
+          "resources": {
+            "cpu_percent_mean": 7.49,
+            "cpu_percent_max": 17.7,
+            "ram_used_gb_mean": 23.44,
+            "ollama_rss_gb_mean": 4.28,
+            "gpu_percent_mean": 5.31,
+            "gpu_percent_max": 15.09,
+            "gpu_measured": true,
+            "samples": 61
+          }
+        }
+      ]
+    },
+    "hybrid": {
+      "status": "COMPLETED",
+      "model": "academicadvisor-lora-uiuc-catalog-2019fa",
+      "cold": {
+        "kind": "cold",
+        "ok": true,
+        "error": null,
+        "timings": {
+          "preprocessing_ms": 0.08,
+          "database_ms": 2.67,
+          "embedding_ms": 0.01,
+          "embedding_cached": true,
+          "retrieval_ms": 52.92,
+          "prompt_ms": 0.03,
+          "model_load_ms": 4486.82,
+          "prompt_eval_ms": 2004.37,
+          "generation_ms": 3479.41,
+          "first_activity_ms": 6566.26,
+          "ttft_ms": 8112.85,
+          "thinking_ms": 1546.59,
+          "request_sent_ms": 56.33,
+          "total_ms": 10049.82,
+          "prompt_tokens": 1235,
+          "output_tokens": 66,
+          "tokens_per_second": 18.97
+        },
+        "resources": {
+          "cpu_percent_mean": 14.6,
+          "cpu_percent_max": 30.8,
+          "ram_used_gb_mean": 26.79,
+          "ollama_rss_gb_mean": 4.28,
+          "gpu_percent_mean": 7.4,
+          "gpu_percent_max": 23.74,
+          "gpu_measured": true,
+          "samples": 19
+        }
+      },
+      "warm_mean": {
+        "preprocessing_ms": 0.09,
+        "embedding_ms": 0.01,
+        "retrieval_ms": 92.19,
+        "database_ms": 2.47,
+        "prompt_ms": 0.03,
+        "model_load_ms": 20.12,
+        "prompt_eval_ms": 54.26,
+        "first_activity_ms": 187.02,
+        "thinking_ms": 1451.34,
+        "ttft_ms": 1638.36,
+        "generation_ms": 3371.08,
+        "total_ms": 3561.21
+      },
+      "warm_runs": [
+        {
+          "kind": "warm",
+          "ok": true,
+          "error": null,
+          "timings": {
+            "preprocessing_ms": 0.05,
+            "database_ms": 1.59,
+            "embedding_ms": 0.01,
+            "embedding_cached": true,
+            "retrieval_ms": 61.43,
+            "prompt_ms": 0.03,
+            "model_load_ms": 19.47,
+            "prompt_eval_ms": 53.48,
+            "generation_ms": 3355.91,
+            "first_activity_ms": 158.73,
+            "ttft_ms": 1610.57,
+            "thinking_ms": 1451.84,
+            "request_sent_ms": 63.58,
+            "total_ms": 3518.81,
+            "prompt_tokens": 1235,
+            "output_tokens": 66,
+            "tokens_per_second": 19.67
+          },
+          "resources": {
+            "cpu_percent_mean": 6.75,
+            "cpu_percent_max": 12.3,
+            "ram_used_gb_mean": 27.38,
+            "ollama_rss_gb_mean": 8.18,
+            "gpu_percent_mean": 4.74,
+            "gpu_percent_max": 4.91,
+            "gpu_measured": true,
+            "samples": 6
+          }
+        },
+        {
+          "kind": "warm",
+          "ok": true,
+          "error": null,
+          "timings": {
+            "preprocessing_ms": 0.06,
+            "database_ms": 2.63,
+            "embedding_ms": 0.01,
+            "embedding_cached": true,
+            "retrieval_ms": 91.88,
+            "prompt_ms": 0.03,
+            "model_load_ms": 26.83,
+            "prompt_eval_ms": 55.53,
+            "generation_ms": 3394.57,
+            "first_activity_ms": 191.82,
+            "ttft_ms": 1642.58,
+            "thinking_ms": 1450.76,
+            "request_sent_ms": 95.07,
+            "total_ms": 3590.71,
+            "prompt_tokens": 1235,
+            "output_tokens": 66,
+            "tokens_per_second": 19.44
+          },
+          "resources": {
+            "cpu_percent_mean": 11.64,
+            "cpu_percent_max": 23.9,
+            "ram_used_gb_mean": 27.18,
+            "ollama_rss_gb_mean": 8.18,
+            "gpu_percent_mean": 5.02,
+            "gpu_percent_max": 5.41,
+            "gpu_measured": true,
+            "samples": 7
+          }
+        },
+        {
+          "kind": "warm",
+          "ok": true,
+          "error": null,
+          "timings": {
+            "preprocessing_ms": 0.15,
+            "database_ms": 3.2,
+            "embedding_ms": 0.02,
+            "embedding_cached": true,
+            "retrieval_ms": 123.25,
+            "prompt_ms": 0.03,
+            "model_load_ms": 14.05,
+            "prompt_eval_ms": 53.78,
+            "generation_ms": 3362.77,
+            "first_activity_ms": 210.51,
+            "ttft_ms": 1661.94,
+            "thinking_ms": 1451.43,
+            "request_sent_ms": 127.25,
+            "total_ms": 3574.12,
+            "prompt_tokens": 1235,
+            "output_tokens": 66,
+            "tokens_per_second": 19.63
+          },
+          "resources": {
+            "cpu_percent_mean": 5.98,
+            "cpu_percent_max": 7.8,
+            "ram_used_gb_mean": 27.03,
+            "ollama_rss_gb_mean": 8.18,
+            "gpu_percent_mean": 4.93,
+            "gpu_percent_max": 5.1,
+            "gpu_measured": true,
+            "samples": 6
+          }
+        }
+      ]
+    }
+  }
+}

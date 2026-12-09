@@ -1,0 +1,343 @@
+{
+  "description": "UW benchmark questions as asked in run 3 (regenerated and checked against the run). Reused so later UW runs ask the same questions.",
+  "institution": "University of Washington",
+  "dataset_version_id": 3,
+  "seed": 2026,
+  "per_category": 3,
+  "questions": [
+    {
+      "id": "prerequisites-01",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for CEE 454?",
+      "reference_answer": "CEE 454 requires CEE 377.",
+      "subject_codes": [
+        "CEE 454"
+      ],
+      "relevant_codes": [
+        "CEE 454"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "CEE 377"
+      ]
+    },
+    {
+      "id": "prerequisites-02",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for LING 550?",
+      "reference_answer": "The catalog lists LING 200, LING 400 as prerequisites for LING 550, without saying whether all are required or some are alternatives.",
+      "subject_codes": [
+        "LING 550"
+      ],
+      "relevant_codes": [
+        "LING 550"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "LING 200",
+        "LING 400"
+      ]
+    },
+    {
+      "id": "prerequisites-03",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for MUSIC 590?",
+      "reference_answer": "The catalog lists no prerequisites for MUSIC 590.",
+      "subject_codes": [
+        "MUSIC 590"
+      ],
+      "relevant_codes": [
+        "MUSIC 590"
+      ],
+      "lora_seen": null,
+      "expected_codes": []
+    },
+    {
+      "id": "existence-01",
+      "category": "existence",
+      "question": "Is URBDP 564 offered?",
+      "reference_answer": "Yes, URBDP 564 (Planning History, Theory, and Ethics) is in the University of Washington catalog.",
+      "subject_codes": [
+        "URBDP 564"
+      ],
+      "relevant_codes": [
+        "URBDP 564"
+      ],
+      "lora_seen": null,
+      "expected_codes": []
+    },
+    {
+      "id": "existence-02",
+      "category": "existence",
+      "question": "Is CHEM 593 offered?",
+      "reference_answer": "Yes, CHEM 593 (Seminar in Organic Chemistry) is in the University of Washington catalog.",
+      "subject_codes": [
+        "CHEM 593"
+      ],
+      "relevant_codes": [
+        "CHEM 593"
+      ],
+      "lora_seen": null,
+      "expected_codes": []
+    },
+    {
+      "id": "existence-03",
+      "category": "existence",
+      "question": "Is GWSS 496 offered?",
+      "reference_answer": "Yes, GWSS 496 (Global Feminisms: International and Indigenous Communities) is in the University of Washington catalog.",
+      "subject_codes": [
+        "GWSS 496"
+      ],
+      "relevant_codes": [
+        "GWSS 496"
+      ],
+      "lora_seen": null,
+      "expected_codes": []
+    },
+    {
+      "id": "invalid_course-01",
+      "category": "invalid_course",
+      "question": "Is TPSYCH 736 a course I can take here?",
+      "reference_answer": "No. TPSYCH 736 is not in the active catalog.",
+      "subject_codes": [
+        "TPSYCH 736"
+      ],
+      "relevant_codes": [],
+      "lora_seen": null,
+      "expected_codes": []
+    },
+    {
+      "id": "invalid_course-02",
+      "category": "invalid_course",
+      "question": "Is SWED 530 a course I can take here?",
+      "reference_answer": "No. SWED 530 is not in the active catalog.",
+      "subject_codes": [
+        "SWED 530"
+      ],
+      "relevant_codes": [],
+      "lora_seen": null,
+      "expected_codes": []
+    },
+    {
+      "id": "invalid_course-03",
+      "category": "invalid_course",
+      "question": "Is TCOM 660 a course I can take here?",
+      "reference_answer": "No. TCOM 660 is not in the active catalog.",
+      "subject_codes": [
+        "TCOM 660"
+      ],
+      "relevant_codes": [],
+      "lora_seen": null,
+      "expected_codes": []
+    },
+    {
+      "id": "missing_information-01",
+      "category": "missing_information",
+      "question": "Which department offers TCES 430?",
+      "reference_answer": "The catalog does not provide the department for TCES 430.",
+      "subject_codes": [
+        "TCES 430"
+      ],
+      "relevant_codes": [
+        "TCES 430"
+      ],
+      "lora_seen": null,
+      "expected_codes": [],
+      "missing_field": "department"
+    },
+    {
+      "id": "missing_information-02",
+      "category": "missing_information",
+      "question": "Which department offers SOC 589?",
+      "reference_answer": "The catalog does not provide the department for SOC 589.",
+      "subject_codes": [
+        "SOC 589"
+      ],
+      "relevant_codes": [
+        "SOC 589"
+      ],
+      "lora_seen": null,
+      "expected_codes": [],
+      "missing_field": "department"
+    },
+    {
+      "id": "missing_information-03",
+      "category": "missing_information",
+      "question": "Which department offers HSTAS 481?",
+      "reference_answer": "The catalog does not provide the department for HSTAS 481.",
+      "subject_codes": [
+        "HSTAS 481"
+      ],
+      "relevant_codes": [
+        "HSTAS 481"
+      ],
+      "lora_seen": null,
+      "expected_codes": [],
+      "missing_field": "department"
+    },
+    {
+      "id": "mandatory-01",
+      "category": "mandatory",
+      "question": "Are all the listed prerequisites for A A 420 mandatory?",
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "subject_codes": [
+        "A A 420"
+      ],
+      "relevant_codes": [
+        "A A 420"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "A A 301",
+        "A A 310",
+        "A A 332",
+        "A A 360"
+      ],
+      "expected_structure": "unspecified"
+    },
+    {
+      "id": "mandatory-02",
+      "category": "mandatory",
+      "question": "Are all the listed prerequisites for BIOL 410 mandatory?",
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "subject_codes": [
+        "BIOL 410"
+      ],
+      "relevant_codes": [
+        "BIOL 410"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "BIOL 340",
+        "BIOL 350",
+        "BIOL 354",
+        "BIOL 355",
+        "BIOL 356",
+        "BIOL 360",
+        "BIOL 380"
+      ],
+      "expected_structure": "unspecified"
+    },
+    {
+      "id": "mandatory-03",
+      "category": "mandatory",
+      "question": "Are all the listed prerequisites for CFRM 415 mandatory?",
+      "reference_answer": "The catalog lists the prerequisites but does not say whether all are required or whether some are alternatives.",
+      "subject_codes": [
+        "CFRM 415"
+      ],
+      "relevant_codes": [
+        "CFRM 415"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "CFRM 405",
+        "CFRM 410"
+      ],
+      "expected_structure": "unspecified"
+    },
+    {
+      "id": "credits-01",
+      "category": "credits",
+      "question": "How many credit hours does ENGL 314 carry?",
+      "reference_answer": "ENGL 314 is listed as 5.",
+      "subject_codes": [
+        "ENGL 314"
+      ],
+      "relevant_codes": [
+        "ENGL 314"
+      ],
+      "lora_seen": null,
+      "expected_codes": [],
+      "expected_values": [
+        "5"
+      ]
+    },
+    {
+      "id": "credits-02",
+      "category": "credits",
+      "question": "How many credit hours does UCONJ 422 carry?",
+      "reference_answer": "UCONJ 422 is listed as 2.",
+      "subject_codes": [
+        "UCONJ 422"
+      ],
+      "relevant_codes": [
+        "UCONJ 422"
+      ],
+      "lora_seen": null,
+      "expected_codes": [],
+      "expected_values": [
+        "2"
+      ]
+    },
+    {
+      "id": "credits-03",
+      "category": "credits",
+      "question": "How many credit hours does B PHYS 114 carry?",
+      "reference_answer": "B PHYS 114 is listed as 4.",
+      "subject_codes": [
+        "B PHYS 114"
+      ],
+      "relevant_codes": [
+        "B PHYS 114"
+      ],
+      "lora_seen": null,
+      "expected_codes": [],
+      "expected_values": [
+        "4"
+      ]
+    },
+    {
+      "id": "follow_up-01",
+      "category": "follow_up",
+      "question": "What do I have to complete before it?",
+      "reference_answer": "SOC 568 requires SOC 518.",
+      "subject_codes": [
+        "SOC 568"
+      ],
+      "relevant_codes": [
+        "SOC 568"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "SOC 518"
+      ],
+      "setup_question": "I am thinking about taking SOC 568. What is it?"
+    },
+    {
+      "id": "follow_up-02",
+      "category": "follow_up",
+      "question": "What do I have to complete before it?",
+      "reference_answer": "ACCTG 450 requires ACCTG 321.",
+      "subject_codes": [
+        "ACCTG 450"
+      ],
+      "relevant_codes": [
+        "ACCTG 450"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "ACCTG 321"
+      ],
+      "setup_question": "I am thinking about taking ACCTG 450. What is it?"
+    },
+    {
+      "id": "follow_up-03",
+      "category": "follow_up",
+      "question": "What do I have to complete before it?",
+      "reference_answer": "The catalog lists TBIOMD 350, TMATH 110 as prerequisites for T BIOL 350, without saying whether all are required or some are alternatives.",
+      "subject_codes": [
+        "T BIOL 350"
+      ],
+      "relevant_codes": [
+        "T BIOL 350"
+      ],
+      "lora_seen": null,
+      "expected_codes": [
+        "TBIOMD 350",
+        "TMATH 110"
+      ],
+      "setup_question": "I am thinking about taking T BIOL 350. What is it?"
+    }
+  ]
+}

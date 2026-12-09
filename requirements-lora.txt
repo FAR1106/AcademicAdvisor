@@ -1,0 +1,12 @@
+# Optional: LoRA fine-tuning and GGUF merge (large install).
+# Install torch first from the index that matches the hardware:
+#   Intel Arc (XPU): pip install torch --index-url https://download.pytorch.org/whl/xpu
+#   CPU only:        pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.6
+transformers>=4.51
+peft>=0.14
+accelerate>=1.0
+datasets>=2.19
+sentencepiece>=0.2
+safetensors>=0.4
+gguf>=0.17
